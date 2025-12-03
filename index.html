@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <div class="dashboard">
+      <button>Open Drawer</button>
+    </div>
+
+    <form
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
+      <div class="top-drawer-section">
+        <div class="top-content-container">
+          <div class="new-project-and-close">
+            <h2 id="drawer-title">New Project</h2>
+            <span class="material-symbols-outlined"> close </span>
+          </div>
+
+          <div class="get-started">
+            <p>
+              Get started by filling in the information below to create your new
+              project.
+            </p>
+          </div>
+        </div>
+
+        <div class="input-groups-container">
+          <div class="input-group">
+            <label for="project-name">Project Name</label>
+            <input type="text" id="project-name" name="project-name" />
+          </div>
+
+          <div class="input-group">
+            <label for="description">Description</label>
+            <textarea id="description" name="description"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="teams-and-privacy-container">
+        <div class="teams-container">
+          <div class="teams-title-container">
+            <p>Team Members</p>
+          </div>
+
+          <div class="avatar-container">
+            <div class="avatar">
+              <img src="./images/avatar 1.avif" alt="avatar 1" />
+            </div>
+            <div class="avatar">
+              <img src="./images/avatar 2.avif" alt="avatar 2" />
+            </div>
+            <div class="avatar">
+              <img src="./images/avatar 3.avif" alt="avatar 3" />
+            </div>
+            <div class="avatar">
+              <img src="./images/avatar 4.avif" alt="avatar 4" />
+            </div>
+            <div class="avatar">
+              <img src="./images/avatar 5.avif" alt="avatar 5" />
+            </div>
+            <div class="add-avatar">+</div>
+          </div>
+        </div>
+
+        <div class="privacy-container">
+          <div class="privacy-title-container">
+            <p>Privacy</p>
+          </div>
+
+          <div class="radio-input-group">
+            <input
+              type="radio"
+              name="privacy"
+              id="public"
+              value="public-access"
+            />
+            <label for="public">Public access</label>
+            <p>Everyone with the link will see this project.</p>
+          </div>
+
+          <div class="radio-input-group">
+            <input
+              type="radio"
+              name="privacy"
+              id="private"
+              value="project-members"
+            />
+            <label for="private">Private to project members</label>
+            <p>Only members of this project would be able to access.</p>
+          </div>
+
+          <div class="radio-input-group">
+            <input
+              type="radio"
+              name="privacy"
+              id="private-to-you"
+              value="private-to-you"
+            />
+            <label for="private-to-you">Private to you</label>
+            <p>You are the only one able to access this project.</p>
+          </div>
+        </div>
+
+        <div class="share-container">
+          <div class="copy-link">
+            <span class="material-symbols-outlined">link</span>
+            <a href="#">Copy link</a>
+          </div>
+
+          <div class="learn-more">
+            <span class="material-symbols-outlined">help</span>
+            <p>Learn more about sharing</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-drawer-section">
+        <div class="button-container">
+          <button class="cancel-button">Cancel</button>
+          <button class="save-button">Save</button>
+        </div>
+      </div>
+    </form>
+  </body>
+</html>
